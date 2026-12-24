@@ -1,0 +1,23 @@
+{
+  "name": "higherorlower",
+  "version": "1.0.0",
+  "description": "Higher or Lower: Football Goals Game",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/situgoo/higherorlower.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/situgoo/higherorlower/issues"
+  },
+  "homepage": "https://github.com/situgoo/higherorlower#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
